@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 45px;
+    font-family: sans-serif;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header p {
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 20px 0;
+    text-align: center;
+    animation: fadeUp 0.8s ease-in-out;
+}
+
+h1 { color: #003366; }
+h2 { color: #005580; }
+h3 { color: #0077aa; }
+h4 { color: #0099cc; }
+h5 { color: #00aaee; }
+h6 { color: #00ccff; }
+
+@keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
